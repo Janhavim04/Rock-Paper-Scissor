@@ -1,19 +1,23 @@
 ✊✋✌️ Rock Paper Scissors Game
 
-A simple and fun Rock Paper Scissors game built with HTML, CSS, and JavaScript. Play against the computer and test your luck!
+A lightweight and entertaining Rock, Paper, Scissors game, challenge the computer and see who comes out on top!
 
-Features
+🔹 Highlights
 
-- Classic Rock, Paper, Scissors logic
-- Play against a computer with random choice generation
-- Responsive design for mobile and desktop
-- Simple and clean UI
-- Real-time score tracking
+Traditional Rock–Paper–Scissors rules
 
-Technologies Used
+Compete against a computer that picks randomly
 
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+Works smoothly on both mobile and desktop screens
 
+Minimalistic and user-friendly interface
 
+Instant score updates during play
+
+🔹 Tech Stack
+
+HTML5 for structure
+
+CSS3 for styling and responsiveness
+
+JavaScript (ES6+) for interactivity and game logic
